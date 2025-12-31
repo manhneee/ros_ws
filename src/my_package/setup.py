@@ -24,9 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'my_node = my_package.publisher_member_function:main',
-            'talker = my_package.publisher_member_function:main',
-            'listener = my_package.subscriber_member_function:main'
+            'explore=my_package.explore_bot:main',
         ],
     },
 )
